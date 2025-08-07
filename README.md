@@ -1,13 +1,29 @@
-<h1 align="center">Hi 👋, here's JianZhang-Group</h1>
-<h3 align="center">A computer vision and intelligent machinery research group of the School of Mechanical Engineering, Tongji University</h3>
+<img align="right" src="https://github-readme-stats.vercel.app/api?username=jianzhang-group&show_icons=true&locale=en" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+### 你好，世界! 👋
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> </p>
+We are the **Jian Zhang Research Group** at the School of Mechanical Engineering, Tongji University.  
+Our work focuses on **Computer Vision**, **Intelligent Manufacturing**, and **Multisensor Fusion** for industrial applications.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jianzhang-group&show_icons=true&locale=en" alt="jianzhang-group" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jianzhang-group&" alt="jianzhang-group" /></p>
+- 📘 **Research Interests**: Computer Vision, Intelligent Manufacturing, Machine Learning, Industrial Inspection  
+- 🛠️ **Applications**: Defect Detection, Acoustic Anomaly Analysis, Industrial Camera Imaging, Smart Automation Systems  
+- 🧠 **Team Lead**: Associate Professor [Jian Zhang](mailto:jzhang@tongji.edu.cn)  
+- 🏛️ **Affiliation**: [School of Mechanical Engineering, Tongji University](https://mefaculty.tongji.edu.cn/)  
+- 📫 **Contact**: jzhang.group@tongji.edu.cn
+
+---
+
+### 🔧 Tech Stack
+
+- 💻 `C#` `Python` `C++`  
+- 🖼️ `OpenCV` `YOLO` `PyTorch` 
+- 🖥️ `WPF` `MVVM` `LibVLCSharp`  
+- 📊 `NumPy` `scikit-learn` `Pandas`
+
+---
+
+### 📌 Stay Tuned
+
+> We are committed to advancing intelligent solutions for real-world industrial challenges through interdisciplinary research and innovation.
