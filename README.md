@@ -19,7 +19,7 @@ Our work focuses on **Computer Vision**, **Intelligent Manufacturing**, and **Mu
 
 - 💻 `C#` `Python` `C++`  
 - 🖼️ `OpenCV` `YOLO` `PyTorch` 
-- 🖥️ `WPF` `MVVM` 
+- 🖥️ `WPF` `MVVM` `PyQt5`
 - 📊 `NumPy` `scikit-learn` `Pandas`
 
 ---
