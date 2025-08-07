@@ -9,9 +9,9 @@ Our work focuses on **Computer Vision**, **Intelligent Manufacturing**, and **Mu
 
 - 📘 **Research Interests**: Computer Vision, Intelligent Manufacturing, Machine Learning, Industrial Inspection  
 - 🛠️ **Applications**: Defect Detection, Acoustic Anomaly Analysis, Industrial Camera Imaging, Smart Automation Systems  
-- 🧠 **Team Lead**: Associate Professor [Jian Zhang](mailto:jzhang@tongji.edu.cn)  
+- 🧠 **Team Lead**: Associate Professor **Jian Zhang** 
 - 🏛️ **Affiliation**: [School of Mechanical Engineering, Tongji University](https://mefaculty.tongji.edu.cn/)  
-- 📫 **Contact**: jzhang.group@tongji.edu.cn
+- 📫 **Contact**: jzhang.group@outlook.com
 
 ---
 
